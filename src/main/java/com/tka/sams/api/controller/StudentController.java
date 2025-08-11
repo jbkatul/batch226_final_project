@@ -31,6 +31,10 @@ public class StudentController {
 
 	@PostMapping("/add-student")
 	public Student createStudent(@RequestBody Student student) {
+
+			// coden to create student object and call setters 
+
+			
 		return studentService.createStudent(student);
 	}
 
